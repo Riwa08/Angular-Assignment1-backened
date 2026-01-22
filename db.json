@@ -1,0 +1,159 @@
+{
+  "quizzes": [
+    {
+      "id": 1,
+      "category": "Angular",
+      "maxScore": 100,
+      "maxTime": 60,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "What is Angular?",
+          "description": "Basic Angular question",
+          "options": [
+            "A framework",
+            "A database",
+            "A language",
+            "A tool"
+          ],
+          "correctAnswer": "A framework",
+          "marksIfCorrect": 10,
+          "negativeMark": 2
+        },
+        {
+          "id": 2,
+          "type": "text",
+          "title": "What is Dependency Injection?",
+          "description": "Explain Dependency Injection",
+          "options": null,
+          "correctAnswer": "A design pattern",
+          "marksIfCorrect": 15,
+          "negativeMark": 3
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "title": "Which directive is used for looping?",
+          "description": "Angular structural directives",
+          "options": [
+            "*ngIf",
+            "*ngFor",
+            "*ngSwitch",
+            "*ngModel"
+          ],
+          "correctAnswer": "*ngFor",
+          "marksIfCorrect": 10,
+          "negativeMark": 2
+        }
+      ]
+    },
+
+    {
+      "id": 2,
+      "category": "React",
+      "maxScore": 100,
+      "maxTime": 60,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "What is React?",
+          "description": "React basics",
+          "options": [
+            "A framework",
+            "A library",
+            "A language",
+            "A DB"
+          ],
+          "correctAnswer": "A library",
+          "marksIfCorrect": 10,
+          "negativeMark": 2
+        },
+        {
+          "id": 2,
+          "type": "text",
+          "title": "What is JSX?",
+          "description": "Explain JSX",
+          "options": null,
+          "correctAnswer": "JavaScript XML",
+          "marksIfCorrect": 15,
+          "negativeMark": 3
+        }
+      ]
+    },
+
+    {
+      "id": 3,
+      "category": "JavaScript",
+      "maxScore": 100,
+      "maxTime": 60,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "What is JavaScript?",
+          "description": "JavaScript basics",
+          "options": [
+            "A scripting language",
+            "A database",
+            "A framework",
+            "A compiler"
+          ],
+          "correctAnswer": "A scripting language",
+          "marksIfCorrect": 10,
+          "negativeMark": 2
+        },
+        {
+          "id": 2,
+          "type": "text",
+          "title": "What is closure?",
+          "description": "Explain closure",
+          "options": null,
+          "correctAnswer": "Function with preserved lexical scope",
+          "marksIfCorrect": 15,
+          "negativeMark": 3
+        }
+      ]
+    },
+
+    {
+      "id": 4,
+      "category": "HTML & CSS",
+      "maxScore": 80,
+      "maxTime": 60,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "What does HTML stand for?",
+          "description": "HTML basics",
+          "options": [
+            "Hyper Text Markup Language",
+            "High Text Machine Language",
+            "Hyperlinks Text Mark Language",
+            "Home Tool Markup Language"
+          ],
+          "correctAnswer": "Hyper Text Markup Language",
+          "marksIfCorrect": 10,
+          "negativeMark": 2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "Which property is used for text color in CSS?",
+          "description": "CSS basics",
+          "options": [
+            "font-color",
+            "color",
+            "text-color",
+            "foreground"
+          ],
+          "correctAnswer": "color",
+          "marksIfCorrect": 10,
+          "negativeMark": 2
+        }
+      ]
+    }
+  ]
+}
